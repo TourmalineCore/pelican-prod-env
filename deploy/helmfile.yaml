@@ -12,7 +12,7 @@ repositories:
   - name: pelican-db-backupper
     url: git+https://github.com/TourmalineCore/pelican-db-backupper.git?ref=7460d187fde973e0d80d330153aecabfeb623a3c
   - name: pelican-env-synchronizer
-    url: git+https://github.com/TourmalineCore/pelican-env-synchronizer.git?ref=0d16e84ede1158d94da837f57bb06230be9a1347
+    url: git+https://github.com/TourmalineCore/pelican-env-synchronizer.git?ref=538b221f7c06690bdd3b7158df9aefe2e3370988
     
 environments:
   prod:
@@ -132,7 +132,7 @@ releases:
     chart: pelican-env-synchronizer/pelican-env-synchronizer
     values:
       # https://helmfile.readthedocs.io/en/latest/#loading-remote-environment-values-files
-      - git::https://github.com/TourmalineCore/pelican-env-synchronizer.git@/ci/values.yaml?ref=0d16e84ede1158d94da837f57bb06230be9a1347
+      - git::https://github.com/TourmalineCore/pelican-env-synchronizer.git@/ci/values.yaml?ref=538b221f7c06690bdd3b7158df9aefe2e3370988
       - values.yaml.gotmpl
       - values-pelican-env-synchronizer.yaml.gotmpl
     hooks:
