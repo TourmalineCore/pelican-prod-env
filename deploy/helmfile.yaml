@@ -97,7 +97,7 @@ releases:
       - pelican-cms
     values:
       # https://helmfile.readthedocs.io/en/latest/#loading-remote-environment-values-files
-      - git::https://github.com/TourmalineCore/pelican-ui.git@/ci/values.yaml?ref=ddfe94f0f3b4e0b8751f5f937350587604ab5bf5
+      - git::https://github.com/TourmalineCore/pelican-ui.git@/ci/values.yaml?ref=7e1785a5e40000b86028ed3e76cf520b3975f886
       - values.yaml.gotmpl
       - values-ui.yaml.gotmpl
 
